@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local tooling, in case a build or check tool is added later
+node_modules/
+.cache/
+.env
+.env.*
+
+# Claude Code: per-developer settings and permissions
+.claude/settings.local.json
+
+# Impeccable: per-developer config
+.impeccable/config.local.json
