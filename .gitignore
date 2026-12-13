@@ -21,5 +21,7 @@ node_modules/
 # Claude Code: per-developer settings and permissions
 .claude/settings.local.json
 
-# Impeccable: per-developer config
+# Impeccable: per-developer config and the hook cache
 .impeccable/config.local.json
+.impeccable/hook.cache.json
+.impeccable/hook.pending.json
