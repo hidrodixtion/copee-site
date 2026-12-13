@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Copee · Clipboard history for the Mac</title>
+  <meta name="description" content="Copee is a clipboard history for your Mac. Press ⇧⌘V in any app, pick something you copied, and it pastes right there. A link can paste as Markdown, a color as RGB, a file as its path.">
+  <link rel="canonical" href="https://copee.adinugroho.app/">
+  <meta name="theme-color" content="#8BA68D">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Copee">
+  <meta property="og:title" content="Copee · Clipboard history for the Mac">
+  <meta property="og:description" content="One copy. Every form. Each clip knows what it is, so a link can paste as Markdown, a color as RGB, a file as its path.">
+  <meta property="og:url" content="https://copee.adinugroho.app/">
+  <meta property="og:image" content="https://copee.adinugroho.app/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Copee’s shelf of clips under the line One copy. Every form.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Copee · Clipboard history for the Mac">
+  <meta name="twitter:description" content="One copy. Every form. Each clip knows what it is, so a link can paste as Markdown, a color as RGB, a file as its path.">
+  <meta name="twitter:image" content="https://copee.adinugroho.app/assets/og.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Copee",
+    "description": "A clipboard history for the Mac. Each clip knows what it is and pastes in the form you need.",
+    "url": "https://copee.adinugroho.app/",
+    "image": "https://copee.adinugroho.app/assets/icon-256.png",
+    "operatingSystem": "macOS 26.5 or later",
+    "applicationCategory": "UtilitiesApplication",
+    "author": { "@type": "Person", "name": "Adi Nugroho", "email": "hello@adinugroho.app" },
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/js/shelf.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/favicon-64.png" alt="" width="28" height="28">Copee</a>
+    <nav class="nav" aria-label="Site">
+      <ul>
+        <li><a href="/#kinds">Kinds</a></li>
+        <li><a href="/#shelf">Shelf</a></li>
+        <li><a href="/#queue">Queue</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+        <li><a href="/support/">Support</a></li>
+      </ul>
+    </nav>
+    <p class="store"><span class="store-status">Coming soon</span></p>
+  </div>
+</header>
+
+<main id="main">
+  <div class="first">
+    <div class="hero wrap grid">
+      <div class="hero-copy">
+        <h1 class="display">One copy. Every form.</h1>
+        <p class="lede">Copee is a clipboard history for your Mac. Press <kbd>⇧⌘V</kbd> in any app, pick something you copied, and it pastes right there. Each clip knows what it is, so a link can paste as Markdown, a color as RGB, a file as its path.</p>
+        <p class="store-line"><span class="store-status">Coming soon to the Mac App Store</span> <span class="store-needs">Free · macOS 26.5 or later</span></p>
+        <p class="mac-note">Copee is a Mac app. The sample shelf below is drawn smaller to fit this screen.</p>
+      </div>
+
+      <section class="specimen" aria-labelledby="specimen-title" data-specimen>
+        <h2 id="specimen-title" class="sr-only">Paste As forms of the selected sample clip</h2>
+        <p class="label-grid"><span class="lg-kind" data-lg-kind>Link</span><span data-lg-forms>6 forms</span><span class="lg-key" data-lg-key>⌘4</span></p>
+        <ol class="forms rows" data-rows>
+          <li><button type="button" class="form" data-index="0" style="--i:0"><kbd>⌥1</kbd><span class="form-name">Plain text</span><span class="form-text" title="https://en.wikipedia.org/wiki/Clipboard_(computing)">https://en.wikipedia.org/wiki/Clipboard_(computing)</span><span class="form-status" aria-hidden="true"></span></button></li>
+          <li><button type="button" class="form" data-index="1" style="--i:1"><kbd>⌥2</kbd><span class="form-name">Markdown link</span><span class="form-text" title="[Clipboard (computing) - Wikipedia](https://en.wikipedia.org/wiki/Clipboard_(computing))">[Clipboard (computing) - Wikipedia](https://en.wikipedia.org/wiki/Clipboard_(computing))</span><span class="form-status" aria-hidden="true"></span></button></li>
+          <li><button type="button" class="form" data-index="2" style="--i:2"><kbd>⌥3</kbd><span class="form-name">Title only</span><span class="form-text" title="Clipboard (computing) - Wikipedia">Clipboard (computing) - Wikipedia</span><span class="form-status" aria-hidden="true"></span></button></li>
+          <li><button type="button" class="form" data-index="3" style="--i:3"><kbd>⌥4</kbd><span class="form-name">Domain only</span><span class="form-text" title="en.wikipedia.org">en.wikipedia.org</span><span class="form-status" aria-hidden="true"></span></button></li>
+          <li><button type="button" class="form" data-index="4" style="--i:4"><kbd>⌥5</kbd><span class="form-name">HTML anchor</span><span class="form-text" title="&lt;a href=&quot;https://en.wikipedia.org/wiki/Clipboard_(computing)&quot;&gt;Clipboard (computing) - Wikipedia&lt;/a&gt;">&lt;a href="https://en.wikipedia.org/wiki/Clipboard_(computing)"&gt;Clipboard (computing) - Wikipedia&lt;/a&gt;</span><span class="form-status" aria-hidden="true"></span></button></li>
+          <li><button type="button" class="form" data-index="5" style="--i:5"><kbd>⌥6</kbd><span class="form-name">Original URL</span><span class="form-text" title="https://en.wikipedia.org/wiki/Clipboard_(computing)?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=december">https://en.wikipedia.org/wiki/Clipboard_(computing)?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=december</span><span class="form-status" aria-hidden="true"></span></button></li>
+        </ol>
+        <p class="specimen-note">Click a form to copy it, or press <kbd data-keys>⌥1 to ⌥6</kbd>.</p>
+      </section>
+    </div>
+
+    <div class="dock">
+      <p class="dock-caption" id="shelf-caption"><strong>Sample clips</strong> <span>Click one, or use <kbd>←</kbd> and <kbd>→</kbd> on the shelf, to set its forms above.</span></p>
+      <section class="shelf" aria-label="Copee’s shelf, with sample clips" data-shelf>
+        <div class="shelf-bar">
+          <label class="search">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="6.75" cy="6.75" r="4.75"/><path d="m10.4 10.4 3.85 3.85"/></svg>
+            <input type="search" placeholder="Search 7 clips" aria-label="Search the sample clips" autocomplete="off" spellcheck="false" data-search>
+          </label>
+          <div class="filters" role="group" aria-label="Filter" data-filters>
+            <span class="pill" aria-hidden="true" data-pill></span>
+            <button type="button" class="filter" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter" data-filter="text" aria-pressed="false">Text</button>
+            <button type="button" class="filter" data-filter="image" aria-pressed="false">Image</button>
+            <button type="button" class="filter" data-filter="link" aria-pressed="false">Link</button>
+            <button type="button" class="filter" data-filter="file" aria-pressed="false">File</button>
+          </div>
+          <a class="queue-chip" href="#queue">
+            <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M1.5 2.5h9M1.5 5h6M1.5 7.5h9M1.5 10h6"/></svg>
+            Queue
+          </a>
+        </div>
+
+        <div class="strip-wrap">
+          <div class="strip" role="listbox" tabindex="0" aria-orientation="horizontal" aria-labelledby="shelf-caption" aria-describedby="strip-help" aria-activedescendant="clip-link" data-strip>
+            <div class="group" role="group" aria-label="Pinned">
+              <span class="group-label is-pinned" aria-hidden="true">Pinned</span>
+
+              <div class="slab has-rule" role="option" id="clip-invoice" aria-selected="false" data-filter="text" data-pinned>
+                <p class="slab-head"><span class="kind">Snippet</span> · 1w <span class="tag">Pinned</span></p>
+                <div class="preview">
+                  <p class="slab-title">Invoice footer</p>
+                  <p class="slab-callout">Stem &amp; Co · VAT 4471 0028<br>Payable within 14 days from the date of issue.</p>
+                </div>
+                <p class="slab-foot"><span class="meta">72 characters</span><span class="return">↵ Paste</span><span class="slot">⌘1</span></p>
+                <template><p data-form="Plain text">Stem &amp; Co · VAT 4471 0028&#10;Payable within 14 days from the date of issue.</p><p data-form="One line">Stem &amp; Co · VAT 4471 0028 Payable within 14 days from the date of issue.</p><p data-form="Title only">Invoice footer</p></template>
+              </div>
+
+              <div class="slab" role="option" id="clip-color" aria-selected="false" data-filter="text" data-pinned>
+                <p class="slab-head"><span class="kind">Color</span> · 1w <span class="tag">Pinned</span></p>
+                <div class="preview"><span class="swatch" style="--swatch: #EC3013"></span></div>
+                <p class="slab-foot"><span class="meta hex">#EC3013</span><span class="return">↵ Paste</span><span class="slot">⌘2</span></p>
+                <template><p data-form="HEX">#EC3013</p><p data-form="RGB">rgb(236, 48, 19)</p><p data-form="OKLCH">oklch(61.1% 0.225 31.5)</p></template>
+              </div>
+            </div>
+
+            <div class="group" role="group" aria-label="Today">
+              <span class="group-label" aria-hidden="true">Today</span>
+
+              <div class="slab has-rule" role="option" id="clip-address" aria-selected="false" data-filter="text">
+                <p class="slab-head"><span class="kind">Address</span> · 3m</p>
+                <div class="preview"><p class="slab-text">221B Baker Street<br>London NW1 6XE<br>United Kingdom</p></div>
+                <p class="slab-foot"><span class="meta">47 characters</span><span class="return">↵ Paste</span><span class="slot">⌘3</span></p>
+                <template><p data-form="Plain text">221B Baker Street&#10;London NW1 6XE&#10;United Kingdom</p><p data-form="One line">221B Baker Street London NW1 6XE United Kingdom</p></template>
+              </div>
+
+              <div class="slab" role="option" id="clip-link" aria-selected="true" data-filter="link">
+                <p class="slab-head"><span class="kind">Link</span> · 4h</p>
+                <div class="preview">
+                  <div class="well">
+                    <span class="site-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.5 3.6 5.3 3.6 8.5s-1.2 6-3.6 8.5M12 3.5c-2.4 2.5-3.6 5.3-3.6 8.5s1.2 6 3.6 8.5M5.2 7.5h13.6M5.2 16.5h13.6"/></svg></span>
+                  </div>
+                  <div class="link-texts">
+                    <p class="slab-title clamp-2">Clipboard (computing) - Wikipedia</p>
+                    <p class="slab-sub">en.wikipedia.org</p>
+                  </div>
+                </div>
+                <p class="slab-foot"><span class="meta">HTTPS</span><span class="return">↵ Paste</span><span class="slot">⌘4</span></p>
+                <template><p data-form="Plain text">https://en.wikipedia.org/wiki/Clipboard_(computing)</p><p data-form="Markdown link">[Clipboard (computing) - Wikipedia](https://en.wikipedia.org/wiki/Clipboard_(computing))</p><p data-form="Title only">Clipboard (computing) - Wikipedia</p><p data-form="Domain only">en.wikipedia.org</p><p data-form="HTML anchor">&lt;a href="https://en.wikipedia.org/wiki/Clipboard_(computing)"&gt;Clipboard (computing) - Wikipedia&lt;/a&gt;</p><p data-form="Original URL">https://en.wikipedia.org/wiki/Clipboard_(computing)?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=december</p></template>
+              </div>
+
+              <div class="slab" role="option" id="clip-code" aria-selected="false" data-filter="text">
+                <p class="slab-head"><span class="kind">Code</span> · 5h</p>
+                <div class="preview"><pre class="code"><span class="kw">const</span> rule = <span class="lit">"2px"</span>;
+<span class="kw">export</span> <span class="kw">default</span> {
+  radius: <span class="lit">22</span>
+};</pre></div>
+                <p class="slab-foot"><span class="meta">JS · 4 lines</span><span class="return">↵ Paste</span><span class="slot">⌘5</span></p>
+                <template><p data-form="Plain text">const rule = "2px";&#10;export default {&#10;  radius: 22&#10;};</p><p data-form="Markdown code block">```js&#10;const rule = "2px";&#10;export default {&#10;  radius: 22&#10;};&#10;```</p></template>
+              </div>
+
+              <div class="slab has-rule" role="option" id="clip-text" aria-selected="false" data-filter="text">
+                <p class="slab-head"><span class="kind">Text</span> · 6h</p>
+                <div class="preview"><p class="slab-text">A bouquet feels more personal when its colors reflect the season.</p></div>
+                <p class="slab-foot"><span class="meta">65 characters</span><span class="return">↵ Paste</span><span class="slot">⌘6</span></p>
+                <template><p data-form="Plain text">A bouquet feels more personal when its colors reflect the season.</p><p data-form="One line">A bouquet feels more personal when its colors reflect the season.</p></template>
+              </div>
+            </div>
+
+            <div class="group" role="group" aria-label="Earlier">
+              <span class="group-label" aria-hidden="true">Earlier</span>
+
+              <div class="slab" role="option" id="clip-file" aria-selected="false" data-filter="file">
+                <p class="slab-head"><span class="kind">File</span> · 1d</p>
+                <div class="preview">
+                  <span class="file-icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M15 4h24l14 14v40a2 2 0 0 1-2 2H15a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" fill="#FBF7F6"/><path d="M39 4v12a2 2 0 0 0 2 2h12Z" fill="#DCD5D1"/><path d="M20 30h24M20 35h24M20 40h17" stroke="#BDB4AF" stroke-width="2" stroke-linecap="round"/><rect x="19" y="46" width="19" height="8" rx="2" fill="#8E8580"/><path d="M22.2 52.2v-4.4h1.7a1.3 1.3 0 0 1 0 2.6h-1.7M27.3 52.2v-4.4h1.3a2.2 2.2 0 0 1 0 4.4ZM32.6 52.2v-4.4h2.6M32.6 50h2" fill="none" stroke="#FBF7F6" stroke-width=".9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                  <p class="slab-title one-line">Q4 report.pdf</p>
+                  <p class="file-folder one-line">Reports</p>
+                </div>
+                <p class="slab-foot"><span class="meta">pdf</span><span class="return">↵ Paste</span><span class="slot">⌘7</span></p>
+                <template><p data-form="Path">/Users/you/Documents/Reports/Q4 report.pdf</p><p data-form="File name">Q4 report.pdf</p><p data-form="File URL">file:///Users/you/Documents/Reports/Q4%20report.pdf</p></template>
+              </div>
+            </div>
+          </div>
+          <p class="strip-empty" hidden data-empty></p>
+          <p class="sr-only" id="strip-help">Left and right arrow keys pick a clip. Return copies its first form. Tab changes the filter. Type to search.</p>
+        </div>
+
+        <div class="shelf-foot">
+          <ul class="hints" aria-label="Keys">
+            <li><kbd>↵</kbd> Paste</li>
+            <li><kbd>⌘1–9</kbd> Paste slot</li>
+            <li><kbd>⌥1–6</kbd> Paste as</li>
+            <li><kbd>⇧↵</kbd> Add to queue</li>
+            <li><kbd>Space</kbd> Details</li>
+            <li><kbd>Type</kbd> to search</li>
+            <li><kbd>⇥</kbd> Filter</li>
+            <li><kbd>⌫</kbd> Delete</li>
+          </ul>
+          <span class="shelf-count" data-count>4 of 7</span>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <section class="section" id="kinds" aria-labelledby="kinds-title">
+    <div class="wrap grid">
+      <div class="section-head">
+        <h2 class="h2" id="kinds-title">Seven kinds, told apart the moment you copy</h2>
+        <p>Copee looks at each thing you copy and gives it a kind. The kind decides how the clip looks on the shelf and which forms it can paste as.</p>
+      </div>
+      <table class="kinds-table">
+        <colgroup><col class="c-kind"><col class="c-count"><col class="c-keys"><col class="c-copied"><col class="c-forms"></colgroup>
+        <thead>
+          <tr><th scope="col">Kind</th><th scope="col">Forms</th><th scope="col">Keys</th><th scope="col">As copied</th><th scope="col">Pastes as</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Text</th>
+            <td class="k-count">2 forms</td>
+            <td class="k-keys"><kbd>⌥1–2</kbd></td>
+            <td class="k-copied">A bouquet feels more personal when its colors reflect the season.</td>
+            <td class="k-forms">Plain text, One line. A titled snippet adds Title only.</td>
+          </tr>
+          <tr>
+            <th scope="row">Address</th>
+            <td class="k-count">2 forms</td>
+            <td class="k-keys"><kbd>⌥1–2</kbd></td>
+            <td class="k-copied">221B Baker Street<br>London NW1 6XE<br>United Kingdom</td>
+            <td class="k-forms">Plain text, One line</td>
+          </tr>
+          <tr>
+            <th scope="row">Link</th>
+            <td class="k-count">6 forms</td>
+            <td class="k-keys"><kbd>⌥1–6</kbd></td>
+            <td class="k-copied mono">https://<wbr>en.wikipedia.org/<wbr>wiki/<wbr>Clipboard<wbr>_(computing)</td>
+            <td class="k-forms">Plain text, Markdown link, Title only, Domain only, HTML anchor, Original URL</td>
+          </tr>
+          <tr>
+            <th scope="row">Color</th>
+            <td class="k-count">3 forms</td>
+            <td class="k-keys"><kbd>⌥1–3</kbd></td>
+            <td class="k-copied mono">#EC3013</td>
+            <td class="k-forms">HEX, RGB, OKLCH</td>
+          </tr>
+          <tr>
+            <th scope="row">Code</th>
+            <td class="k-count">2 forms</td>
+            <td class="k-keys"><kbd>⌥1–2</kbd></td>
+            <td class="k-copied mono">const rule = "2px";</td>
+            <td class="k-forms">Plain text, Markdown code block</td>
+          </tr>
+          <tr>
+            <th scope="row">Image</th>
+            <td class="k-count">1 form</td>
+            <td class="k-keys"><kbd>↵</kbd></td>
+            <td class="k-copied"><svg class="image-glyph" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="22" height="18" rx="3"/><circle cx="10" cy="11" r="2"/><path d="m3.8 20.5 6.2-5.5 4.5 4 3.5-3 6.2 5"/></svg>A screenshot or a photo</td>
+            <td class="k-forms">The image itself</td>
+          </tr>
+          <tr>
+            <th scope="row">File</th>
+            <td class="k-count">3 forms</td>
+            <td class="k-keys"><kbd>⌥1–3</kbd></td>
+            <td class="k-copied mono">Q4 report.pdf</td>
+            <td class="k-forms">Path, File name, File URL</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="kinds-foot">Every kind is free. Paste As, picking one of these forms with <kbd>⌥1</kbd> to <kbd>⌥6</kbd>, is part of Copee Pro.</p>
+    </div>
+  </section>
+
+  <section class="section" id="shelf" aria-labelledby="shelf-title">
+    <div class="wrap grid">
+      <div class="section-head">
+        <h2 class="h2" id="shelf-title">The shelf opens over the app you are in</h2>
+        <p>Press <kbd class="key">⇧⌘V</kbd> in any app, and the shelf opens over it. Click away or press <kbd class="key">Esc</kbd> to close it. Your typing goes back to that app.</p>
+        <p>Pick a clip with the arrow keys or with the pointer. Every action shows its key beside it, so the shelf teaches you its keys as you use it.</p>
+      </div>
+      <dl class="keys" aria-label="Shelf keys">
+        <div><dt><kbd>↵</kbd></dt><dd>Paste</dd></div>
+        <div><dt><kbd>⌥↵</kbd></dt><dd>Paste as plain text</dd></div>
+        <div><dt><kbd>⌘1–9</kbd></dt><dd>Paste slot</dd></div>
+        <div><dt><kbd>⌥1–6</kbd></dt><dd>Paste as</dd></div>
+        <div><dt><kbd>⇧↵</kbd></dt><dd>Add to queue</dd></div>
+        <div><dt><kbd>Space</kbd></dt><dd>Details</dd></div>
+        <div><dt><kbd>⌫</kbd></dt><dd>Delete</dd></div>
+        <div><dt><kbd>⌘Z</kbd></dt><dd>Undo delete</dd></div>
+        <div><dt><kbd>⇥</kbd></dt><dd>Filter</dd></div>
+        <div><dt><kbd>Esc</kbd></dt><dd>Close</dd></div>
+      </dl>
+      <div class="shelf-notes">
+        <p>Type to search. Filter by All, Text, Image, Link or File. Pin the clips you reach for, and they stay at the front. The rest fall into Today and Earlier.</p>
+        <p>With the Accessibility permission, Copee pastes for you. Without it, <kbd class="key">↵</kbd> copies the clip and you press <kbd class="key">⌘V</kbd> yourself. You can use Copee either way.</p>
+      </div>
+      <ul class="edges" aria-label="Where the shelf can sit">
+        <li>
+          <figure>
+            <svg viewBox="0 0 160 104" fill="none" aria-hidden="true"><rect x="1" y="1" width="158" height="102" rx="8" stroke="currentColor" stroke-width="1.5"/><path d="M1 13h158" stroke="currentColor" stroke-width="1"/><rect x="8" y="74" width="144" height="22" rx="6" fill="currentColor"/></svg>
+            <figcaption>Bottom edge</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <svg viewBox="0 0 160 104" fill="none" aria-hidden="true"><rect x="1" y="1" width="158" height="102" rx="8" stroke="currentColor" stroke-width="1.5"/><path d="M1 13h158" stroke="currentColor" stroke-width="1"/><rect x="8" y="20" width="30" height="76" rx="6" fill="currentColor"/></svg>
+            <figcaption>Left edge</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <svg viewBox="0 0 160 104" fill="none" aria-hidden="true"><rect x="1" y="1" width="158" height="102" rx="8" stroke="currentColor" stroke-width="1.5"/><path d="M1 13h158" stroke="currentColor" stroke-width="1"/><rect x="122" y="20" width="30" height="76" rx="6" fill="currentColor"/></svg>
+            <figcaption>Right edge</figcaption>
+          </figure>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="queue" aria-labelledby="queue-title">
+    <div class="wrap grid">
+      <div class="section-head">
+        <h2 class="h2" id="queue-title">Line clips up, then paste them in order</h2>
+        <p>The paste queue is part of Copee Pro. Press <kbd class="key">⇧↵</kbd> on each clip you want, in order. Then each <kbd class="key">⌘V</kbd> in the other app pastes the next one.</p>
+        <p>Copee needs no Input Monitoring permission for this, and Paste in the Edit menu works too.</p>
+      </div>
+      <ol class="queue-demo" aria-label="A sample queue of three clips">
+        <li><span class="q-num">1</span><span class="q-kind">Text</span><span class="q-text">Sam Taylor</span><span class="q-when">The first <kbd>⌘V</kbd> pastes the name.</span></li>
+        <li><span class="q-num">2</span><span class="q-kind">Text</span><span class="q-text">sam@example.com</span><span class="q-when">The second <kbd>⌘V</kbd> pastes the email.</span></li>
+        <li><span class="q-num">3</span><span class="q-kind">Address</span><span class="q-text">221B Baker Street, London NW1 6XE, United Kingdom</span><span class="q-when">The third <kbd>⌘V</kbd> pastes the address.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" id="privacy" aria-labelledby="privacy-title">
+    <div class="wrap grid">
+      <div class="section-head">
+        <h2 class="h2" id="privacy-title">What you copy stays on your Mac</h2>
+        <p>Copee has no account, no ads and no analytics. It keeps your clips in a store on your Mac and sends them nowhere.</p>
+        <p class="more"><a href="/privacy/">Read the privacy policy</a></p>
+      </div>
+      <dl class="facts">
+        <div>
+          <dt>Trackers come off</dt>
+          <dd>When you copy a link, Copee removes tracking parameters such as utm_source and fbclid. The link as you copied it stays on your Mac, for Paste As.
+            <span class="url-specimen"><span>https://<wbr>en.wikipedia.org/<wbr>wiki/<wbr>Clipboard<wbr>_(computing)</span><del><span class="sr-only">Removed: </span>?utm_source=newsletter<wbr>&amp;utm_medium=email<wbr>&amp;utm_campaign=december</del></span></dd>
+        </div>
+        <div>
+          <dt>Concealed clips are not kept</dt>
+          <dd>Password managers mark what they copy as concealed. Copee does not keep those clips.</dd>
+        </div>
+        <div>
+          <dt>Link previews visit the site</dt>
+          <dd>To show a link’s title and picture, Copee visits the link from your Mac, so the site sees a visit. One switch in Settings → Privacy turns this off.</dd>
+        </div>
+        <div>
+          <dt>Purchases go through Apple</dt>
+          <dd>Apple handles payment for Copee Pro. RevenueCat sees your purchases under an anonymous ID. It never sees your clips.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="pro" aria-labelledby="pro-title">
+    <div class="wrap grid">
+      <div class="section-head">
+        <h2 class="h2" id="pro-title">Free to use. Copee&nbsp;Pro adds two things.</h2>
+      </div>
+      <div class="plans">
+        <div class="plan">
+          <h3>Free</h3>
+          <ul>
+            <li><b>Clip history</b> of the latest 200, 1,000 or 5,000 clips</li>
+            <li><b>Search and filters</b></li>
+            <li><b>Pins and groups</b></li>
+            <li><b>Every kind</b> of clip</li>
+            <li><b>Tracker removal</b></li>
+            <li><b>Link previews</b></li>
+            <li><b>The shelf on any edge</b> of the screen</li>
+          </ul>
+        </div>
+        <div class="plan">
+          <h3>Copee Pro</h3>
+          <ul>
+            <li><b>Paste As</b>, to paste a clip in any of its forms</li>
+            <li><b>The paste queue</b>, to paste clips in order</li>
+          </ul>
+          <p class="terms">As a yearly subscription or a one-time purchase.</p>
+          <p class="terms">If a subscription lapses, Paste As and the queue lock again. Copee deletes nothing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="close" aria-labelledby="close-title">
+    <div class="wrap grid">
+      <div class="close-inner">
+        <img src="/assets/icon-256.png" alt="" width="96" height="96" loading="lazy">
+        <h2 class="h2" id="close-title"><span class="store-status">Coming soon to the Mac App Store</span></h2>
+        <span class="store-needs">macOS 26.5 or later</span>
+        <p class="more">Questions before then? <a href="/support/">Visit Support</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/favicon-64.png" alt="" width="24" height="24">Copee</a>
+    <p>Clipboard history for the Mac</p>
+    <ul>
+      <li><a href="/privacy/">Privacy</a></li>
+      <li><a href="/support/">Support</a></li>
+      <li><a href="mailto:hello@adinugroho.app">hello@adinugroho.app</a></li>
+    </ul>
+    <p class="copyright">© 2026 Adi Nugroho</p>
+  </div>
+</footer>
+
+<p class="sr-only" role="status" aria-live="polite" data-live></p>
+</body>
+</html>
