@@ -23,10 +23,13 @@ same world dresses `/support/`, `/privacy/` and `404.html`, which are Read pages
 
 ## Constraints
 
-- Type: system fonts only. This is the user's decision: no web font is downloaded or
-  requested. SF Pro on a Mac (`-apple-system, BlinkMacSystemFont, system-ui`), the
-  platform sans elsewhere. Forms and code in `ui-monospace, "SF Mono", Menlo`.
-- No third-party requests of any kind: no fonts, analytics, CDNs or embeds.
+- Type: Geist for text and Geist Mono for forms and code, both loaded from Google
+  Fonts. The user chose them on 13 December 2026. This decision replaces the earlier
+  decision to use system fonts only. The system stacks stay behind them as fallbacks.
+  The shelf keeps the system faces, SF Pro and SF Mono on a Mac, because it reproduces
+  the macOS app.
+- The only third-party request is Google Fonts, at `fonts.googleapis.com` and
+  `fonts.gstatic.com`. The page has no analytics, no other CDNs and no embeds.
 - Static HTML, CSS and one small script. The page must read fully with no script.
 
 ## Direction contract
@@ -35,10 +38,10 @@ THESIS: Each clip is set like a typeface in a specimen sheet: one thing, shown i
 every form it can paste as. The page refuses the category default, a white page with
 a centered headline over a MacBook mockup and a feature carousel.
 
-OWN-WORLD: A printed specimen sheet in three inks from the app icon. The ground is
-sage (#8BA68D). Text is deep green ink at full density (about #1D2F25). Deep green
-(#3C5848) fills bands. Cream (#EFE9D4) is the paper of reading pages and the type on
-deep green bands. Hairline ink rules, a measured 12-column grid, one baseline unit,
+OWN-WORLD: A printed specimen sheet in the cream and the two greens of the app icon.
+The ground is cream (#EEE8D3). Text is deep green ink at full density (#1D2F25). Deep
+green (#3C5848) fills bands. A lighter paper (#F8F4E7) is the ground of reading pages
+and the type on deep green bands. Hairline ink rules, a measured 12-column grid, one baseline unit,
 tabular figures, and a label grid (kind, number of forms, key) on every entry. Ember
 (#FF563C) appears only inside the shelf, which keeps the app's own warm glass.
 
