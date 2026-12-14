@@ -182,7 +182,6 @@ kbd {
 .brand img {
   width: 28px;
   height: 28px;
-  filter: drop-shadow(0 0.5px 1px color-mix(in srgb, var(--ink) 30%, transparent));
 }
 
 .nav ul {
@@ -1490,8 +1489,6 @@ a.store-status {
 .close img {
   width: 96px;
   height: 96px;
-  /* The icon's cream slab meets a cream ground. A soft shadow, as macOS draws under icons, keeps its edge. */
-  filter: drop-shadow(0 2px 4px color-mix(in srgb, var(--ink) 24%, transparent));
 }
 
 .close .h2 {
