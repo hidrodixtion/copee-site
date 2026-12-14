@@ -4,7 +4,8 @@ The website for Copee, a clipboard history app for the Mac. It is served by GitH
 Pages at https://copee.adinugroho.app.
 
 The site is plain HTML, CSS and one small script. It has no build step and no
-dependencies, and it loads nothing from other servers.
+dependencies. The only files it loads from other servers are its two fonts, Geist
+and Geist Mono, from Google Fonts.
 
 ## Pages
 
