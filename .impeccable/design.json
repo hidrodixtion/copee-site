@@ -313,7 +313,7 @@
       {
         "name": "shelf-panel",
         "value": "inset 0 0 0 1px rgb(255 255 255 / 0.18), 0 24px 48px -12px rgb(10 6 5 / 0.5), 0 2px 8px rgb(10 6 5 / 0.18)",
-        "purpose": "The shelf's rim and drop. The sheet is flat. Outside the shelf, only the app icon casts a shadow."
+        "purpose": "The shelf's rim and drop. The sheet is flat, and nothing outside the shelf casts a shadow."
       },
       {
         "name": "slab-rest",
@@ -329,16 +329,6 @@
         "name": "ember-fill",
         "value": "0 4px 14px rgb(236 48 19 / 0.5)",
         "purpose": "Plain shadow under solid Ember fills only (filter pill, pinned slot uses 0 3px 10px)."
-      },
-      {
-        "name": "icon-small",
-        "value": "drop-shadow(0 0.5px 1px color-mix(in srgb, var(--ink) 30%, transparent))",
-        "purpose": "The app icon in the masthead and footer wordmark. A filter, not a box-shadow. The one exception to the Flat Sheet Rule, next to the shelf."
-      },
-      {
-        "name": "icon-large",
-        "value": "drop-shadow(0 2px 4px color-mix(in srgb, var(--ink) 24%, transparent))",
-        "purpose": "The 96px app icon in the closing section. Its cream slab meets a cream ground, and macOS draws a soft shadow under icons."
       }
     ],
     "motion": [
@@ -450,7 +440,7 @@
   ],
   "narrative": {
     "northStar": "The Specimen Sheet",
-    "overview": "The site is a printed type-specimen sheet in three inks from the app icon. Each clip is set the way a foundry sets a typeface: one thing, shown in every form it can paste as, each form on its own ruled line. The ground is cream with deep green ink. Deep green bands reverse to light paper type, and reading pages are a lighter paper. Hairline ink rules, a twelve-column grid, tabular figures and a label grid over every entry give the structure. Boxes, cards and shadows do not.\n\nOne object is not printed: the Copee shelf, set into the sheet at the app's true scale. It keeps the app's own warm glass and its one Ember accent, so the visitor sees the shipped product and not a drawing of it. The sheet is flat and quiet, and the shelf is the only lit thing on the page.\n\nType is Geist for text and Geist Mono for the forms of a clip. The user chose both on 13 December 2026, and the site loads them from Google Fonts. This decision replaces the earlier one of system fonts only. Google Fonts is the only third-party request, and the privacy page says so. The shelf keeps the system faces, because it reproduces the macOS app. Heavy display weight, tight tracking and a mono waterfall carry the sheet.",
+    "overview": "The site is a printed type-specimen sheet in three inks from the first app icon. Each clip is set the way a foundry sets a typeface: one thing, shown in every form it can paste as, each form on its own ruled line. The ground is cream with deep green ink. Deep green bands reverse to light paper type, and reading pages are a lighter paper. Hairline ink rules, a twelve-column grid, tabular figures and a label grid over every entry give the structure. Boxes, cards and shadows do not.\n\nOne object is not printed: the Copee shelf, set into the sheet at the app's true scale. It keeps the app's own warm glass and its one Ember accent, so the visitor sees the shipped product and not a drawing of it. The sheet is flat and quiet, and the shelf is the only lit thing on the page.\n\nType is Geist for text and Geist Mono for the forms of a clip. The user chose both on 13 December 2026, and the site loads them from Google Fonts. This decision replaces the earlier one of system fonts only. Google Fonts is the only third-party request, and the privacy page says so. The shelf keeps the system faces, because it reproduces the macOS app. Heavy display weight, tight tracking and a mono waterfall carry the sheet.",
     "keyCharacteristics": [
       "Three inks on cream: deep green ink text, deep green bands, light paper for reading pages and for type on bands.",
       "Hairline ink rules carry all structure. A 2px ink rule over a 1px ink rule opens every label grid and table.",
@@ -458,7 +448,7 @@
       "Geist on the sheet, Geist Mono for the forms of a clip, and the system faces inside the shelf.",
       "Tabular figures on every label, count, key and date.",
       "Sentence case everywhere. Nothing is in capitals or letter-spaced open.",
-      "Ember exists only inside the shelf."
+      "Ember exists only inside the shelf and the app icon."
     ],
     "rules": [
       {
@@ -468,7 +458,7 @@
       },
       {
         "name": "The Ember Stays on the Shelf Rule",
-        "body": "Ember and its gradient appear only inside the shelf. A color value shown as data on the sheet is ink text, never an Ember swatch.",
+        "body": "Ember and its gradient appear only inside the shelf and in the app icon, which is the app's own artwork. A color value shown as data on the sheet is ink text, never an Ember swatch.",
         "section": "colors"
       },
       {
@@ -493,7 +483,7 @@
       },
       {
         "name": "The Flat Sheet Rule",
-        "body": "Nothing printed on the sheet casts a shadow. The shelf is the only object with depth, so it reads as the only lit object. The app icon is the one exception. Its cream slab meets a cream ground, and macOS draws a soft shadow under icons. So the icon carries a soft ink drop shadow, and nothing else on the sheet does.",
+        "body": "Nothing printed on the sheet casts a shadow. The shelf is the only object with depth, so it reads as the only lit object.",
         "section": "elevation"
       }
     ],
@@ -512,7 +502,7 @@
       "Do not add a font beyond Geist and Geist Mono, or a third-party request beyond Google Fonts. Both are the user's decisions.",
       "Do not set the shelf in Geist. It keeps the system faces of the app.",
       "Do not set text in capitals or with open letter-spacing.",
-      "Do not put sheet content in cards or give sheet elements shadows. Only the shelf and the app icon have depth.",
+      "Do not put sheet content in cards or give sheet elements shadows. Only the shelf has depth.",
       "Do not add a hue to the sheet beyond ground, ink, band green and paper.",
       "Do not change the shelf away from the app's system. Change it only where contrast on the ground requires it, and record the change here."
     ]

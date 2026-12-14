@@ -194,7 +194,7 @@ components:
 
 **Creative North Star: "The Specimen Sheet"**
 
-The site is a printed type-specimen sheet in three inks from the app icon. Each clip is set the way a foundry sets a typeface: one thing, shown in every form it can paste as, each form on its own ruled line. The ground is cream with deep green ink. Deep green bands reverse to light paper type, and reading pages are a lighter paper. Hairline ink rules, a twelve-column grid, tabular figures and a label grid over every entry give the structure. Boxes, cards and shadows do not.
+The site is a printed type-specimen sheet in three inks from the first app icon. Each clip is set the way a foundry sets a typeface: one thing, shown in every form it can paste as, each form on its own ruled line. The ground is cream with deep green ink. Deep green bands reverse to light paper type, and reading pages are a lighter paper. Hairline ink rules, a twelve-column grid, tabular figures and a label grid over every entry give the structure. Boxes, cards and shadows do not.
 
 One object is not printed: the Copee shelf, set into the sheet at the app's true scale. It keeps the app's own warm glass and its one Ember accent, so the visitor sees the shipped product and not a drawing of it. The sheet is flat and quiet, and the shelf is the only lit thing on the page.
 
@@ -207,11 +207,11 @@ Type is Geist for text and Geist Mono for the forms of a clip. The user chose bo
 - Geist on the sheet, Geist Mono for the forms of a clip, and the system faces inside the shelf.
 - Tabular figures on every label, count, key and date.
 - Sentence case everywhere. Nothing is in capitals or letter-spaced open.
-- Ember exists only inside the shelf.
+- Ember exists only inside the shelf and the app icon.
 
 ## Colors
 
-A three-ink print palette from the app icon, plus the shelf's Ember, which never leaves the shelf. The user chose this palette, "Icon Cream", on 13 December 2026. It replaces the sage ground. The tokens are named for their roles: ground, ink, band and paper.
+A three-ink print palette from the first app icon, plus the shelf's Ember. The user chose this palette, "Icon Cream", on 13 December 2026. It replaces the sage ground. On 14 December 2026 the app icon changed to two charcoal slabs and an Ember slab, and the palette stayed. The tokens are named for their roles: ground, ink, band and paper.
 
 ### Primary
 - **Specimen Ink** (`{colors.ink}`): all text on the ground and on paper, every rule, focus rings, and the fill of the copied status and the skip link. It holds about 11.5:1 on the ground and 12.8:1 on paper.
@@ -227,7 +227,7 @@ A three-ink print palette from the app icon, plus the shelf's Ember, which never
 - **Ink Note** (`{colors.ink-note}`): the quiet sans notes inside a specimen form. It is a color, not an opacity, so it holds about 5.1:1 on the ground and 5.5:1 on paper.
 - **Band Rule** (`{colors.band-rule}`): the hairline between rows on a deep green band.
 
-styles.css writes every derived token as `color-mix(in srgb, var(--ink) N%, transparent)` or `color-mix(in srgb, var(--paper) N%, transparent)`. The values above are the same colors written as alpha. Other ink mixes in use are 55% for link underlines, 50% for key cap borders and 30% and 24% for the icon shadows. Paper at 60% marks links and key caps on bands.
+styles.css writes every derived token as `color-mix(in srgb, var(--ink) N%, transparent)` or `color-mix(in srgb, var(--paper) N%, transparent)`. The values above are the same colors written as alpha. Other ink mixes in use are 55% for link underlines and 50% for key cap borders. Paper at 60% marks links and key caps on bands.
 
 ### Tertiary (shelf only)
 - **Ember** (`{colors.ember}`): the 2px ring and glow of the selected slab, inside the shelf and nowhere else.
@@ -238,7 +238,7 @@ styles.css writes every derived token as `color-mix(in srgb, var(--ink) N%, tran
 ### Named Rules
 **The Three Inks Rule.** The sheet is ground, ink, band green and paper, and nothing else. Ink goes on the ground or on paper. Paper goes on band green. No fourth hue, and no tints of the inks beyond the rule, wash and note mixes above.
 
-**The Ember Stays on the Shelf Rule.** Ember and its gradient appear only inside the shelf. A color value shown as data on the sheet is ink text, never an Ember swatch.
+**The Ember Stays on the Shelf Rule.** Ember and its gradient appear only inside the shelf and in the app icon, which is the app's own artwork. A color value shown as data on the sheet is ink text, never an Ember swatch.
 
 ## Typography
 
@@ -297,15 +297,13 @@ Responsive behavior:
 
 ## Elevation & Depth
 
-The sheet is flat. It has no raised cards and no layered surfaces. The only depth on the sheet is the change of ground between the cream ground, deep green bands and light paper. Almost all elevation in the system belongs to the shelf, which follows the depth model of the app (see the Shelf component). The one other shadow is under the app icon.
+The sheet is flat. It has no raised cards and no layered surfaces. The only depth on the sheet is the change of ground between the cream ground, deep green bands and light paper. All elevation in the system belongs to the shelf, which follows the depth model of the app (see the Shelf component).
 
 ### Shadow Vocabulary
-- **Icon shadow, small** (`filter: drop-shadow(0 0.5px 1px color-mix(in srgb, var(--ink) 30%, transparent))`): the app icon in the masthead and footer wordmark.
-- **Icon shadow, large** (`filter: drop-shadow(0 2px 4px color-mix(in srgb, var(--ink) 24%, transparent))`): the 96px app icon in the closing section.
 - **The shelf's shadows:** the panel drop, the slab drops, the Ember glow and the shadows under Ember fills. They come from the app's DESIGN.md and stay inside the shelf.
 
 ### Named Rules
-**The Flat Sheet Rule.** Nothing printed on the sheet casts a shadow. The shelf is the only object with depth, so it reads as the only lit object. The app icon is the one exception. Its cream slab meets a cream ground, and macOS draws a soft shadow under icons. So the icon carries a soft ink drop shadow, and nothing else on the sheet does.
+**The Flat Sheet Rule.** Nothing printed on the sheet casts a shadow. The shelf is the only object with depth, so it reads as the only lit object.
 
 ## Shapes
 
@@ -336,7 +334,7 @@ Shortcuts are `kbd` at weight 600 with tabular figures. In running prose, a key 
 
 ### Links and navigation
 - **Inline links:** the text color, with a 1px underline at 55% ink and a 0.22em offset. On hover, the underline is 2px at full ink. On bands, the underline is paper at 60%.
-- **Masthead:** the icon and wordmark (18px, 700) at left, Nav links, and the store status at right, all on a 1px ink rule. The icon carries the small icon shadow. Nav links show no underline at rest. On hover or for the current page, they show a 2px underline.
+- **Masthead:** the icon and wordmark (18px, 700) at left, Nav links, and the store status at right, all on a 1px ink rule. Nav links show no underline at rest. On hover or for the current page, they show a 2px underline.
 - **Footer:** the same row on a 1px ink rule, at 14px/20px.
 
 ### Store status
@@ -379,6 +377,6 @@ The Copee shelf, from the app's design system in `../../macos/Copee/DESIGN.md` (
 - **Do not** add a font beyond Geist and Geist Mono, or a third-party request beyond Google Fonts. Both are the user's decisions.
 - **Do not** set the shelf in Geist. It keeps the system faces of the app.
 - **Do not** set text in capitals or with open letter-spacing.
-- **Do not** put sheet content in cards or give sheet elements shadows. Only the shelf and the app icon have depth.
+- **Do not** put sheet content in cards or give sheet elements shadows. Only the shelf has depth.
 - **Do not** add a hue to the sheet beyond ground, ink, band green and paper.
 - **Do not** change the shelf away from the app's system. Change it only where contrast on the ground requires it, and record the change here.

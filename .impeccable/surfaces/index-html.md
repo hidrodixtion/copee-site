@@ -38,7 +38,7 @@ THESIS: Each clip is set like a typeface in a specimen sheet: one thing, shown i
 every form it can paste as. The page refuses the category default, a white page with
 a centered headline over a MacBook mockup and a feature carousel.
 
-OWN-WORLD: A printed specimen sheet in the cream and the two greens of the app icon.
+OWN-WORLD: A printed specimen sheet in the cream and the two greens of the first app icon.
 The ground is cream (#EEE8D3). Text is deep green ink at full density (#1D2F25). Deep
 green (#3C5848) fills bands. A lighter paper (#F8F4E7) is the ground of reading pages
 and the type on deep green bands. Hairline ink rules, a measured 12-column grid, one baseline unit,

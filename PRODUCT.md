@@ -84,7 +84,9 @@ or file URL. Three things follow from that and belong to Copee:
 
 - Name: **Copee**. Maker: **Adi Nugroho**. Contact: **hello@adinugroho.app**.
   Confirmed by the user.
-- App icon: three overlapping rounded slabs, cream, sage and deep green.
+- App icon: three overlapping rounded slabs. The two back slabs are warm charcoal
+  (#423E3D and #29221F). The front slab is the app's Ember gradient, #FF8A72 to
+  #EC3013. It replaced the cream, sage and deep green icon on 14 December 2026.
 - The app's shelf has its own visual language ("Slabs on a Lit Shelf": warm Charcoal
   glass, Lit White text, one Ember accent). Any rendering of the shelf on the site
   must match the shipped shelf.
@@ -93,7 +95,9 @@ or file URL. Three things follow from that and belong to Copee:
 
 ## Evidence on Hand
 
-- App icon PNGs: `Copee/Assets.xcassets/AppIcon.appiconset/` in the app repo.
+- App icon artwork: the Affinity file `icon.af`. The site's icon PNGs are drawn from
+  its SVG export. The app repo keeps its own PNGs in
+  `Copee/Assets.xcassets/AppIcon.appiconset/`.
 - Development captures of the real shelf, with sample clips:
   `reports/01-onboarding/images/shelf-sample.png` and the images under
   `reports/02-*/images/` and `reports/03-*/images/` in the app repo.
